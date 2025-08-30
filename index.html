@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>تماس و تلگرام | لینک بیو</title>
+  <meta name="description" content="ورود سریع به تلگرام و تماس تلفنی." />
+  <meta name="theme-color" content="#229ED9" />
+  <meta property="og:title" content="تماس و تلگرام" />
+  <meta property="og:description" content="برای ارتباط سریع روی یکی از دکمه‌ها بزن." />
+  <style>
+    :root{
+      --bg:#0b0f14;--card:#121821;--text:#e9eef5;--muted:#93a0b2;
+      --brand:#229ED9;--brand-700:#1b82b3;--call:#22c55e;--call-700:#1ea553;
+      --radius:16px;--shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+    @media (prefers-color-scheme: light){
+      :root{--bg:#f6f8fc;--card:#ffffff;--text:#0f1420;--muted:#5a6678;--shadow:0 8px 24px rgba(0,0,0,.08);}
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:"Segoe UI",Tahoma,"IRANSans",Roboto,system-ui,sans-serif;
+      background:
+        radial-gradient(900px 400px at 80% -10%, color-mix(in oklab, var(--brand) 14%, transparent), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      display:grid; place-items:center;
+      padding:24px env(safe-area-inset-right) 32px env(safe-area-inset-left);
+    }
+    .wrap{width:min(560px, 100%)}
+    .card{
+      background: color-mix(in oklab, var(--card) 92%, transparent);
+      border:1px solid color-mix(in oklab, var(--text) 10%, transparent);
+      border-radius:24px;
+      padding:22px;
+      box-shadow:var(--shadow);
+      backdrop-filter: blur(10px);
+      animation:fade .5s ease both;
+    }
+    @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    .profile{
+      display:flex; align-items:center; gap:14px; margin-bottom:10px;
+    }
+    .avatar{
+      width:64px; height:64px; border-radius:50%;
+      background:linear-gradient(180deg, color-mix(in oklab, var(--brand) 35%, transparent), transparent), var(--card);
+      display:grid; place-items:center; font-weight:900; color:#fff; letter-spacing:.5px;
+      box-shadow:0 8px 18px color-mix(in oklab, var(--brand) 35%, transparent);
+    }
+    h1{font-size:1.2rem; margin:0}
+    .bio{margin:6px 0 0; color:var(--muted); font-size:.95rem}
+    .links{margin-top:14px; display:flex; flex-direction:column; gap:10px}
+    .btn{
+      --bg:var(--card); --bg2:var(--card); --fg:var(--text); --bd:transparent;
+      display:flex; align-items:center; justify-content:center; gap:10px;
+      width:100%; min-height:56px; padding:12px 14px;
+      border-radius:var(--radius); border:1px solid var(--bd);
+      background:linear-gradient(180deg, var(--bg), var(--bg2));
+      color:var(--fg); text-decoration:none; font-weight:800;
+      transition:transform .06s ease, filter .2s ease, background .2s ease;
+      box-shadow:0 8px 18px rgba(0,0,0,.10);
+    }
+    .btn:hover{transform:translateY(-1px)}
+    .btn:active{transform:translateY(0)}
+    .btn svg{width:22px; height:22px}
+    .btn-telegram{ --bg:var(--brand); --bg2:var(--brand-700); --fg:#fff }
+    .btn-call{ --bg:var(--call); --bg2:var(--call-700); --fg:#072; color:#fff }
+    .footer{
+      text-align:center; color:var(--muted); font-size:.85rem; margin-top:12px;
+    }
+    .social{
+      display:flex; justify-content:center; gap:10px; margin-top:8px;
+    }
+    .social a{
+      display:inline-flex; align-items:center; justify-content:center;
+      width:42px; height:42px; border-radius:12px;
+      background: color-mix(in oklab, var(--text) 8%, transparent);
+      text-decoration:none; color:var(--text);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" aria-label="لینک‌های تماس">
+      <div class="profile">
+        <div class="avatar" aria-hidden="true">LN</div>
+        <div>
+          <h1>RESTYLE</h1>
+          <p class="bio">برای ارتباط سریع یکی از گزینه‌ها را انتخاب کنید.</p>
+        </div>
+      </div>
+
+      <div class="links">
+        <!-- Telegram: لینک وب که اگر اپ نصب باشد آن را باز می‌کند -->
+        <a class="btn btn-telegram" href="https://t.me/USERNAME" target="_blank" rel="noopener">
+          <!-- آیکن تلگرام -->
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none">
+            <path d="M22 3.5 2.8 11.1c-.9.36-.88 1.67.02 2l4.67 1.7 1.84 5.6c.28.86 1.36 1.08 1.96.39l2.8-3.22 4.85 3.55c.78.57 1.9.14 2.12-.8L23.9 4.9c.22-.95-.7-1.73-1.9-1.4Z" fill="#fff"/>
+          </svg>
+          <span>پیام در تلگرام</span>
+        </a>
+
+        <!-- جایگزین مستقیم اپ (اختیاری): tg://resolve?domain=USERNAME -->
+        <!-- <a class="btn btn-telegram" href="tg://resolve?domain=USERNAME">باز کردن در اپ تلگرام</a> -->
+
+        <!-- Call -->
+        <a class="btn btn-call" href="tel:+989363853538">
+          <!-- آیکن تماس -->
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none">
+            <path d="M6.6 3.8c.4-.4.9-.6 1.4-.3l2.3 1.1c.6.3.9 1 .7 1.6l-.8 2.3a2 2 0 0 0 .5 2l3.3 3.3a2 2 0 0 0 2 .5l2.3-.8c.7-.2 1.4.1 1.6.7l1.1 2.3c.3.5.1 1.1-.3 1.4-2.1 2-6.7 2.5-12-2.8S4.6 5.9 6.6 3.8Z" fill="#fff"/>
+          </svg>
+          <span>تماس تلفنی</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="footer">
+      <div>از خرید خود لذت ببرید</div>
+      <div class="social" aria-label="شبکه‌ها">
+        <a href="https://t.me/USERNAME" target="_blank" rel="noopener" aria-label="تلگرام">✈️</a>
+        <a href="tel:+989000000000" aria-label="تماس">📞</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+
